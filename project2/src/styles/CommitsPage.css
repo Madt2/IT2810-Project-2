@@ -5,9 +5,11 @@
 
 .commits {
     border: 2px solid black;
-    width: 50%;
+    width: 80%;
     margin: auto;
     background-color: #DAF7A6;
+    max-height: 75vh; 
+    overflow: auto;
 }
 
 .dateRange{
