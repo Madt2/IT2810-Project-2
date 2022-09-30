@@ -1,5 +1,9 @@
-const home = require("../pages/Home.tsx");
+import * as React from 'react'
+import Home from '../pages/Home'
 
-test('adds 1 + 2 to equal 3', () => {
-    expect(home(1, 2)).toBe(3);
-  });
+const ReactTestRenderer = require('react-test-renderer');
+
+it('renders correctly', () => {
+  const tree = ReactTestRenderer.create(<Home />).toJSON()
+  expect(tree).toMatchSnapshot()
+})
